@@ -1,0 +1,14 @@
+<div class="marco">
+    <h3>{body.title}</h3>
+    <p>Servidor base Node.js corriendo correctamente.</p>
+</div>
+
+<script src="socket.io.min.js"></script>
+<script type="text/javascript">
+'use strict';
+var socket = io(); // load socket.io-client and connect to the host that serves the page
+
+window.addEventListener('load', function() {
+	console.log('Cliente conectado vía Socket.IO');
+});
+</script>

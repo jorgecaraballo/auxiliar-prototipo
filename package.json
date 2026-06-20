@@ -1,0 +1,21 @@
+{
+  "name": "auxiliar-prototipo",
+  "version": "1.0.0",
+  "description": "Servidor base Node.js puro para Raspberry Pi con Socket.IO",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["nodejs", "raspberry-pi", "socket.io", "base"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "onoff": "^6.0.3",
+    "socket.io": "^4.5.0"
+  }
+}
